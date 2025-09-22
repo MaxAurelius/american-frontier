@@ -66,6 +66,8 @@
 
         /* 2. CSS STYLING: CONTENT CONTAINER & TYPOGRAPHY */
         #content-container {
+            margin: 0 auto;
+
             width: 100%;
             max-width: 800px;
             text-align: center;
@@ -225,3 +227,186 @@
 
 </body>
 </html>
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The American Frontier</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --background-color: #FFFFFF;
+            --text-primary: #121212;
+            --text-secondary: #3D3D3D;
+            --text-tertiary: #666666;
+            --border-color: #C2C2C2;
+        }
+
+        /* GLOBAL RESET & BASE */
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        body {
+            background-color: #FFFFFF;
+            transition: background-color 1s ease-in-out;
+        }
+
+        /* VIDEO CONTAINER */
+        #video-background-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            z-index: -1;
+            opacity: 0;
+            background-color: #000000;
+            transition: opacity 2s ease-in-out;
+        }
+
+        #background-video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        /* CONTENT CONTAINER & TYPOGRAPHY */
+        #content-container {
+            margin: 0 auto;
+
+            width: 100%;
+            max-width: 800px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 2.5rem;
+            min-height: 100vh;
+            padding: 4vw 2vw;
+            position: relative;
+            z-index: 1;
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            font-size: clamp(2.5rem, 7vw, 6rem);
+            line-height: 1.1;
+            color: var(--background-color);
+            letter-spacing: 0.02em;
+            text-shadow: 0px 2px 8px rgba(0, 0, 0, 0.5);
+        }
+
+        .sub-headline, .fine-print {
+            font-family: 'Source Sans 3', sans-serif;
+            color: var(--background-color);
+            text-shadow: 0px 1px 4px rgba(0, 0, 0, 0.7);
+        }
+
+        .sub-headline {
+            font-weight: 400;
+            font-size: clamp(1.1rem, 2vw, 1.3rem);
+            line-height: 1.6;
+            max-width: 55ch;
+        }
+
+        .fine-print {
+            font-size: clamp(0.9rem, 1.5vw, 1rem);
+            line-height: 1.6;
+            max-width: 60ch;
+            margin-top: 1rem; /* Added margin for spacing */
+        }
+
+        /* --- MODIFIED CTA BUTTON --- */
+        /* This now styles an <a> tag to look like the previous button */
+        .cta-button {
+            display: inline-block; /* Makes the <a> tag behave like a block element */
+            font-family: 'Source Sans 3', sans-serif;
+            font-weight: 600;
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            text-decoration: none; /* Removes the underline from the link */
+            color: var(--text-primary);
+            background-color: var(--background-color);
+            border: 1px solid var(--background-color);
+            border-radius: 0;
+            padding: 16px;
+            cursor: pointer;
+            transition: background-color 0.2s ease, color 0.2s ease;
+            width: 100%;
+            max-width: 450px;
+            margin-top: 1rem;
+        }
+
+        .cta-button:hover {
+            background-color: transparent;
+            color: var(--background-color);
+        }
+    </style>
+</head>
+<body>
+
+    <div id="video-background-container">
+        <video id="background-video" src="flag-video.mp4" muted playsinline loop></video>
+    </div>
+
+    <main id="content-container">
+        
+        <h1>THE AMERICAN FRONTIER</h1>
+
+        <p class="sub-headline">
+            A strategic initiative to forge America's technological sovereignty.
+            <br>
+            Applications for the inaugural Frontier Fellowship are now open.
+        </p>
+
+        <a href="/briefing" class="cta-button">
+            VIEW THE MISSION BRIEF & FELLOWSHIP
+        </a>
+
+        <p class="fine-print">
+            An independent project dedicated to renewing the spirit of national ambition.
+        </p>
+
+    </main>
+
+<script>
+    // --- Video Sequence Code (Unchanged) ---
+    const videoContainer = document.getElementById('video-background-container');
+    const video = document.getElementById('background-video');
+    const body = document.body;
+
+    // A slight delay to ensure the page is ready before starting animations
+    setTimeout(() => {
+        body.style.backgroundColor = 'transparent';
+        videoContainer.style.opacity = '1';
+        video.play().catch(error => {
+            // Autoplay was prevented. This can happen on some browsers.
+            // You might want to show a play button or handle this gracefully.
+            console.error("Video autoplay failed:", error);
+        });
+    }, 10);
+
+    // --- Form Submission Code (REMOVED) ---
+    // The previous JavaScript for handling form submission is no longer needed
+    // as we are now using a simple link. The page is lighter and more focused.
+
+</script>
+
+</body>
+</html> -->
